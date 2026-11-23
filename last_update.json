@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-16T21:29",
-  "total": 228,
+  "timestamp": "2026-11-23T23:11",
+  "total": 240,
   "novos": 12,
   "encerrados_neste_run": 0,
   "por_status": {
@@ -8,6 +8,6 @@
     "monitor": 16,
     "soon": 12,
     "always": 13,
-    "verificar": 155
+    "verificar": 167
   }
 }
